@@ -1,0 +1,6 @@
+  - Found on line: 2
+  - Found on line: 3
+  - Found on line: 4
+  - Found on line: 5
+  - Found on line: 8
+Toplam 'test.txt': 5
